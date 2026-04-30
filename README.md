@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌤️ Forecast - MERN Stack Weather App
 
 A full-featured real-time weather application built with the **MERN stack**, inspired by MSN Weather. 
@@ -175,3 +176,6 @@ This project demonstrates:
 ## 📄 License
 
 MIT — Free to use for educational purposes.
+=======
+# Weather_application-MERN-STACK-
+>>>>>>> eca9014318f4609c3b762fc3127fb7ab09aaa90a

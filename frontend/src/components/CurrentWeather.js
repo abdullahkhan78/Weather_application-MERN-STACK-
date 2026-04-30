@@ -1,3 +1,4 @@
+/* eslint-disable no-unused-vars */
 import React from 'react';
 import { useWeather } from '../context/WeatherContext';
 import { formatTime, getWeatherIcon, getWindDirection, getAQIColor, unitSymbol, speedUnit } from '../utils/helpers';
